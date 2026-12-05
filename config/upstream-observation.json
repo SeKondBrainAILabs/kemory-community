@@ -1,14 +1,15 @@
 {
   "accepted_baseline": "2aa9da45db4ae3651834db7a49077da2d597af36",
-  "candidate_count": 1157,
+  "candidate_count": 1739,
   "decision_counts": {
-    "adapt": 1075,
+    "adapt": 1577,
     "exclude": 2,
-    "mixed": 36,
-    "review": 46
+    "mixed": 84,
+    "port": 1,
+    "review": 77
   },
   "details_included": false,
-  "first_parent_commit_count": 1159,
-  "observed_head": "1b0bddd4504cdac8ab8c1373181b7ebafccdd7f4",
+  "first_parent_commit_count": 1741,
+  "observed_head": "9fd20f8fbf13899b54f1be0693eb48a626cd945b",
   "schema_version": 1
 }
